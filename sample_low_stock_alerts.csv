@@ -1,0 +1,11 @@
+﻿product_id,product_name,category,stock,sales,revenue,orders,date
+P2001,Smart Speaker,Electronics,8,120,8400.00,100,2026-04-01
+P2002,Desk Organizer,Home,5,30,900.00,25,2026-04-02
+P2003,Pet Treats,Grocery,12,45,675.00,40,2026-04-03
+P2004,Water Bottle,Home,4,28,420.00,22,2026-04-04
+P2005,Kitchen Knife Set,Home,18,20,1400.00,18,2026-04-05
+P2006,Wireless Charger,Electronics,10,55,1650.00,50,2026-04-06
+P2007,LED Desk Lamp,Home,3,15,675.00,12,2026-04-07
+P2008,Organic Shampoo,Beauty,7,40,1200.00,35,2026-04-08
+P2009,Travel Backpack,Apparel,20,25,1500.00,20,2026-04-09
+P2010,Air Purifier,Home,9,32,1920.00,30,2026-04-10
